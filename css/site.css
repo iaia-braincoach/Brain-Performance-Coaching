@@ -261,13 +261,6 @@ img { display: block; max-width: 100%; }
 @media (max-width: 900px) {
   .nav-inner { padding: 14px 24px; }
 }
-@media (max-width: 760px) {
-  .nav-name { font-size: 0; }
-  .nav-name::before {
-    content: "BPC";
-    font-size: 15px; font-weight: 700; letter-spacing: 0.04em;
-  }
-}
 
 /* ── Footer ──────────────────────────────────────────────────────── */
 .footer {
